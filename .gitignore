@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Next.js build & static export
+.next/
+out/
+next-env.d.ts
+
+# Environment variables (keep example template tracked)
+.env*
+!.env.local.example
+
+# Security audit outputs & local artifacts
+audits/
+.DS_Store
+*.log
